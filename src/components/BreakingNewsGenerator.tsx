@@ -35,9 +35,9 @@ function pickRandom(list: readonly string[], exclude?: string): string {
 }
 
 const INITIAL_SLOTS: SlotState = {
-  country: countries[0],
-  accusation: accusations[0],
-  location: locations[0],
+  country: "Cuba",
+  accusation: "was secretly funding Black Lives Matter",
+  location: "in Minnesota",
 };
 
 const TOTAL_COMBINATIONS = (
